@@ -1,0 +1,21 @@
+/* Variables CSS para la tienda Tecnova */
+
+:root {
+  /* Paleta de colores */
+  --nav-bg: #1B263B;
+  --bg: #F4F4F4;
+  --surface: #FFFFFF;
+  --text-color: #1B263B;
+  --muted: #6B7280;
+  --accent: #FF6F00;
+  --accent-dark: #E65C00;
+
+  /* Tipografía */
+  --heading-font: 'Montserrat', sans-serif;
+  --body-font: 'Open Sans', sans-serif;
+  --logo-font: 'Montserrat', sans-serif;
+
+  /* Botones */
+  --cta-bg: #FF6F00;
+  --cta-text: #FFFFFF;
+}

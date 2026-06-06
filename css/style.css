@@ -1,0 +1,663 @@
+/* Estilos CSS para la tienda Tecnova */
+
+nav {
+  position: sticky;
+  top: 0;
+  background-color: var(--nav-bg);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 72px;
+  z-index: 1000;
+}
+
+.nav-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--logo-font);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--cta-text);
+  text-decoration: none;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li {
+  display: inline;
+}
+
+.nav-menu a {
+  font-family: var(--body-font);
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 600;
+}
+
+.nav-menu a:hover {
+  color: var(--accent);
+}
+
+.cta-button {
+  font-family: var(--body-font);
+  background-color: var(--cta-bg);
+  color: var(--cta-text);
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 1.8rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-button:hover {
+  background-color: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+.secondary-button {
+  font-family: var(--body-font);
+  color: var(--accent);
+  background: transparent;
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.secondary-button:hover {
+  background-color: rgba(255, 111, 0, 0.1);
+}
+
+.logo-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: var(--accent);
+}
+
+.logo-text {
+  display: inline-block;
+}
+
+body {
+  font-family: var(--body-font);
+  margin: 0;
+  line-height: 1.75;
+  color: var(--text-color);
+  background-color: var(--bg);
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+section {
+  padding: 4rem 0;
+}
+
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1607107348104-ec5bf7b3cf50');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: white;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(27, 38, 59, 0.85);
+  z-index: 1;
+}
+
+.hero-content {
+  display: grid;
+  align-items: center;
+  min-height: 70vh;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-copy {
+  max-width: 640px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  color: #A0AEC0;
+  font-weight: 700;
+}
+
+.hero-title {
+  font-family: var(--heading-font);
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  margin: 0 0 1.25rem;
+  line-height: 1.05;
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  color: #E2E8F0;
+  max-width: 620px;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.problema,
+.solucion,
+.beneficios,
+.productos,
+.testimonios,
+.faq,
+.cta-final {
+  background-color: var(--surface);
+}
+
+.problema {
+  background-color: #F8FAFC;
+  padding: 6rem 0; /* Más padding para hacerla más prominente */
+  text-align: center;
+  border-top: 1px solid #E2E8F0; /* Línea sutil para separar */
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.problem-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.alert-circle {
+  font-size: 2rem;
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.problema .section-title {
+  font-size: 2.5rem; /* Título más grande para mayor prominencia */
+}
+
+.solucion {
+  background-color: var(--surface);
+  padding: 6rem 0; /* Más padding para hacerla más prominente */
+  text-align: center;
+  border-top: 1px solid #E2E8F0; /* Línea sutil para separar */
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.solucion .section-title {
+  font-size: 2.5rem; /* Título más grande para mayor prominencia */
+}
+
+.productos {
+  background-color: #F8FAFC; /* Gris claro para destacar */
+  padding: 6rem 0; /* Más padding para prominencia */
+  text-align: center;
+  border-top: 1px solid #E2E8F0; /* Línea sutil para separar */
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.productos .section-title {
+  font-size: 2.5rem; /* Título más grande */
+}
+
+.productos .icon {
+  font-size: 3rem; /* Íconos más grandes para mayor impacto */
+}
+
+.section-title {
+  font-family: var(--heading-font);
+  font-size: 2.25rem;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+.section-description {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.beneficios,
+.testimonios {
+  text-align: center;
+}
+
+.beneficios-grid,
+.productos-grid,
+.testimonios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.75rem;
+  margin-top: 2.5rem;
+}
+
+.beneficio-card,
+.producto-card,
+.testimonio {
+  background: white;
+  padding: 2rem;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
+.producto-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+}
+
+.icon {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 1.25rem;
+}
+
+.beneficio-card h3,
+.producto-card h3,
+.testimonio h3 {
+  font-family: var(--heading-font);
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.beneficio-card p,
+.producto-card p,
+.testimonio p {
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.75;
+}
+
+.producto-card {
+  text-align: center; /* Centrar íconos, títulos y texto */
+}
+
+.testimonio p {
+  font-style: normal;
+  color: #334155;
+  margin-bottom: 1.5rem;
+}
+
+.testimonio cite {
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.testimonio-stars {
+  font-size: 1.85rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.4rem;
+  color: var(--accent);
+}
+
+.faq {
+  background-color: #F4F4F4;
+  padding: 6rem 0;
+  text-align: center;
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.faq .section-title {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.faq-list {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.faq-item:hover {
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+  background-color: #FAFBFC;
+}
+
+.faq-button {
+  width: 100%;
+  padding: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--heading-font);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  transition: color 0.25s ease;
+}
+
+.faq-button:hover {
+  color: var(--accent);
+}
+
+.faq-question {
+  text-align: left;
+  flex: 1;
+}
+
+.faq-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: var(--accent);
+  flex-shrink: 0;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateY(-3px);
+}
+
+.faq-item.active .faq-chevron {
+  transform: rotate(180deg) translateY(-3px);
+}
+
+.faq-content {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+}
+
+.faq-item.active .faq-content {
+  max-height: 300px;
+  opacity: 1;
+}
+
+.faq-content p {
+  margin: 0;
+  padding: 0 1.5rem 1.5rem;
+  color: var(--muted);
+  text-align: left;
+  line-height: 1.75;
+  font-size: 0.95rem;
+}
+
+.cta-final {
+  position: relative;
+  color: white;
+  text-align: center;
+  min-height: 420px;
+  padding: 4rem 0;
+  background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.cta-final::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(27, 38, 59, 0.7);
+  pointer-events: none;
+}
+
+.cta-final-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 1.25rem;
+  justify-items: center;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.cta-final h2 {
+  font-family: var(--heading-font);
+  font-size: clamp(2rem, 3vw, 3rem);
+  margin: 0;
+}
+
+.cta-final-copy {
+  max-width: 620px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.cta-final .cta-button {
+  font-size: 1.05rem;
+  padding: 1rem 2.25rem;
+}
+
+.site-footer {
+  background-color: var(--nav-bg);
+  color: #FFFFFF;
+  padding: 4rem 0 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: start;
+  justify-items: center;
+}
+
+.footer-brand,
+.footer-links,
+.footer-contact {
+  color: #E2E8F0;
+  text-align: center;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+  font-family: var(--logo-font);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  font-family: var(--heading-font);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #FFFFFF;
+}
+
+.footer-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.85rem;
+}
+
+.footer-links a,
+.footer-contact a {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--accent);
+}
+
+.footer-contact p {
+  margin: 0 0 0.9rem;
+}
+
+.footer-bottom {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+@media (max-width: 900px) {
+  .nav-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-menu {
+    justify-content: center;
+  }
+
+  .hero-content {
+    min-height: auto;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-button {
+    padding: 1.25rem;
+  }
+
+  .faq-content p {
+    padding: 0 1.25rem 1.25rem;
+  }
+
+  .faq-item.active .faq-content {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 640px) {
+  nav {
+    padding: 1rem 1.2rem;
+  }
+
+  .container {
+    padding: 0 1.2rem;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  section {
+    padding: 3rem 0;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+/* ==========================================================================
+   NUEVAS INTERACCIONES DINÁMICAS (JS + CSS)
+   ========================================================================== */
+
+/* 1. Estilos base para el efecto Scroll Reveal */
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s cubic-bezier(0.25, 1, 0.5, 1), transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform, opacity;
+}
+
+/* Estado cuando JavaScript detecta que el usuario llegó al elemento */
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Retraso secuencial para que las tarjetas de productos no aparezcan todas de golpe */
+.productos-grid a:nth-child(1) .producto-card { transition-delay: 0.1s; }
+.productos-grid a:nth-child(2) .producto-card { transition-delay: 0.25s; }
+.productos-grid a:nth-child(3) .producto-card { transition-delay: 0.4s; }
+
+/* 2. Microinteracciones mejoradas para las tarjetas de producto */
+.producto-link {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto-link:hover .producto-card {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  border-color: var(--accent);
+}
+
+/* 3. Transición de suavizado para el acordeón de FAQs */
+.faq-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.faq-item.active .faq-chevron {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+.faq-chevron {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
